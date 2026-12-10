@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emre Can Gunal · Software engineer and iOS apps</title>
+<meta name="description" content="Emre Can Gunal is a software engineer in Istanbul. iPhone apps and games (Katlac, Kesitra, Date Me?, Closer Deck, Tek Hamle, Keyroke), open-source developer tools and experience.">
+<link rel="canonical" href="https://emregunal.github.io/">
+<meta name="theme-color" content="#f4f0e6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://emregunal.github.io/">
+<meta property="og:title" content="Emre Can Gunal · Software engineer and iOS apps">
+<meta property="og:description" content="Software engineer in Istanbul. Six iPhone apps and games since November 2026, plus open-source developer tools.">
+<meta property="og:image" content="https://emregunal.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    var lang = saved === 'tr' || saved === 'en' ? saved
+      : ((navigator.language || '').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en');
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang;
+  })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Emre Can Gunal",
+  "jobTitle": "Software Engineer",
+  "url": "https://emregunal.github.io/",
+  "address": { "@type": "PostalAddress", "addressLocality": "Istanbul", "addressCountry": "TR" },
+  "sameAs": [
+    "https://emregunal.com",
+    "https://github.com/emregunal",
+    "https://www.linkedin.com/in/emre-gunal"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main"><span data-l="tr" lang="tr">İçeriğe geç</span><span data-l="en" lang="en">Skip to content</span></a>
+
+<header class="top" id="top-bar">
+  <div class="wrap top-inner">
+    <a class="brand" href="#main" aria-label="Emre Can Gunal">
+      <span class="mark" aria-hidden="true">EG</span>
+      <span class="brand-name">Emre Can Gunal</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#apps"><span data-l="tr" lang="tr">Uygulamalar</span><span data-l="en" lang="en">Apps</span></a>
+      <a href="#projects"><span data-l="tr" lang="tr">Projeler</span><span data-l="en" lang="en">Projects</span></a>
+      <a href="#experience"><span data-l="tr" lang="tr">Deneyim</span><span data-l="en" lang="en">Experience</span></a>
+      <a href="#contact"><span data-l="tr" lang="tr">İletişim</span><span data-l="en" lang="en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Dil / Language">
+      <button type="button" data-set-lang="tr" lang="tr" aria-pressed="false">TR</button>
+      <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="kicker reveal" style="--d:0">
+        <span data-l="tr" lang="tr">Yazılım mühendisi · İstanbul</span><span data-l="en" lang="en">Software engineer · Istanbul</span>
+      </p>
+      <h1 id="hero-title" class="reveal" style="--d:1">Emre Can <em>Gunal</em><span class="dot">.</span></h1>
+      <p class="lede reveal" style="--d:2">
+        <span data-l="tr" lang="tr">Yazılım mühendisiyim. Asıl işim cihaz telemetrisi, sistem sağlığı ve gerçek zamanlı veri. Kasım 2026'dan beri iPhone için küçük oyunlar ve uygulamalar da yayınlıyorum.</span>
+        <span data-l="en" lang="en">I'm a software engineer. My day job is device telemetry, system health and real-time data. Since November 2026 I've also been shipping small games and apps for iPhone.</span>
+      </p>
+      <div class="cta reveal" style="--d:3">
+        <a class="btn btn-ink" href="#apps"><span data-l="tr" lang="tr">Uygulamalara bak</span><span data-l="en" lang="en">See the apps</span></a>
+        <a class="btn btn-line" href="https://emregunal.com" data-site-path="/">emregunal.com <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <div class="mat-wrap">
+      <div class="mat matbg" id="mat">
+        <span class="mat-num" style="left:25%" aria-hidden="true">5</span>
+        <span class="mat-num" style="left:50%" aria-hidden="true">10</span>
+        <span class="mat-num" style="left:75%" aria-hidden="true">15</span>
+
+        <a class="tile" href="#app-katlac" draggable="false" style="--x:7%;--y:9%;--r:-6deg;--i:0"><img src="assets/icons/katlac.jpg" alt="Katlac" width="256" height="256" draggable="false"></a>
+        <a class="tile" href="#app-kesitra" draggable="false" style="--x:40%;--y:5%;--r:5deg;--i:1"><img src="assets/icons/kesitra.jpg" alt="Kesitra" width="256" height="256" draggable="false"></a>
+        <a class="tile" href="#app-dateme" draggable="false" style="--x:73%;--y:11%;--r:-4deg;--i:2"><img src="assets/icons/dateme.jpg" alt="Date Me?" width="256" height="256" draggable="false"></a>
+        <a class="tile" href="#app-closerdeck" draggable="false" style="--x:12%;--y:41%;--r:4deg;--i:3"><img src="assets/icons/closerdeck.jpg" alt="Closer Deck" width="256" height="256" draggable="false"></a>
+        <a class="tile" href="#app-tekhamle" draggable="false" style="--x:45%;--y:38%;--r:-5deg;--i:4"><img src="assets/icons/tekhamle.jpg" alt="Tek Hamle: Domino" width="256" height="256" draggable="false"></a>
+        <a class="tile" href="#app-keyroke" draggable="false" style="--x:75%;--y:44%;--r:6deg;--i:5"><img src="assets/icons/keyroke.jpg" alt="Keyroke" width="256" height="256" draggable="false"></a>
+
+        <div class="label" style="--i:6">
+          <p class="label-date"><span data-l="tr" lang="tr">Kas – Ara 2026</span><span data-l="en" lang="en">Nov – Dec 2026</span></p>
+          <p class="label-big"><span data-l="tr" lang="tr">6 iOS uygulaması</span><span data-l="en" lang="en">6 iOS apps</span></p>
+          <p class="label-line" data-line="live"><b data-count="live">3</b> <span data-l="tr" lang="tr">App Store'da</span><span data-l="en" lang="en">on the App Store</span></p>
+          <p class="label-line" data-line="review"><b data-count="review">3</b> <span data-l="tr" lang="tr">Apple incelemesinde</span><span data-l="en" lang="en">in Apple review</span></p>
+        </div>
+
+        <p class="mat-hint" aria-hidden="true"><span data-l="tr" lang="tr">ikonları sürükleyin</span><span data-l="en" lang="en">drag the icons</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 Apps -->
+  <section class="wrap sec" id="apps" aria-labelledby="apps-title">
+    <header class="sec-head">
+      <span class="sec-num">01</span>
+      <h2 id="apps-title"><span data-l="tr" lang="tr">Uygulamalar</span><span data-l="en" lang="en">Apps</span></h2>
+      <p class="sec-note"><span data-l="tr" lang="tr">Hepsi iPhone için. En yenisi en üstte.</span><span data-l="en" lang="en">All for iPhone. Newest first.</span></p>
+    </header>
+
+    <ol class="apps">
+      <li class="app" id="app-katlac" data-appid="6844161667" data-status="review">
+        <img class="app-icon" src="assets/icons/katlac.jpg" alt="" width="72" height="72" loading="lazy">
+        <div class="app-body">
+          <div class="app-top">
+            <h3>Katlac</h3>
+            <span class="status"><span class="s-live"><span data-l="tr" lang="tr">App Store'da</span><span data-l="en" lang="en">On the App Store</span></span><span class="s-review"><span data-l="tr" lang="tr">İncelemede</span><span data-l="en" lang="en">In review</span></span></span>
+          </div>
+          <p class="app-meta"><span data-l="tr" lang="tr">Bulmaca · Ara 2026</span><span data-l="en" lang="en">Puzzle · Dec 2026</span></p>
+          <p class="app-desc">
+            <span data-l="tr" lang="tr">Kâğıdı katla, bir kareyi del, sonra aç. Açılan delikler hedef karttaki desene oturmalı. 100 bölüm, internet gerekmez.</span>
+            <span data-l="en" lang="en">Fold the paper, punch a square, then open it up. The holes have to match the pattern on the target card. 100 levels, no internet needed.</span>
+          </p>
+          <p class="app-links">
+            <a class="store-link" href="https://apps.apple.com/app/id6844161667" hidden><span data-l="tr" lang="tr">App Store'da aç</span><span data-l="en" lang="en">View on the App Store</span> <span aria-hidden="true">↗</span></a>
+            <a href="https://cemre-tech.github.io/katlac-support/"><span data-l="tr" lang="tr">Destek sayfası</span><span data-l="en" lang="en">Support page</span> <span aria-hidden="true">↗</span></a>
+          </p>
+        </div>
+      </li>
+
+      <li class="app" id="app-kesitra" data-appid="6843682941" data-status="review">
+        <img class="app-icon" src="assets/icons/kesitra.jpg" alt="" width="72" height="72" loading="lazy">
+        <div class="app-body">
+          <div class="app-top">
+            <h3>Kesitra</h3>
+            <span class="status"><span class="s-live"><span data-l="tr" lang="tr">App Store'da</span><span data-l="en" lang="en">On the App Store</span></span><span class="s-review"><span data-l="tr" lang="tr">İncelemede</span><span data-l="en" lang="en">In review</span></span></span>
+          </div>
+          <p class="app-meta"><span data-l="tr" lang="tr">Bulmaca · Ara 2026</span><span data-l="en" lang="en">Puzzle · Dec 2026</span></p>
+          <p class="app-desc">
+            <span data-l="tr" lang="tr">Gizli bir küp yapısını önden, yandan ve üstten çizimlerinden kur. Üç görünüş de tutunca bölüm geçer. İnternet gerekmez.</span>
+            <span data-l="en" lang="en">Build a hidden cube structure from its front, side and top drawings. Match all three views to clear the level. No internet needed.</span>
+          </p>
+          <p class="app-links">
+            <a class="store-link" href="https://apps.apple.com/app/id6843682941" hidden><span data-l="tr" lang="tr">App Store'da aç</span><span data-l="en" lang="en">View on the App Store</span> <span aria-hidden="true">↗</span></a>
+            <a href="https://cemre-tech.github.io/kesitra-support/"><span data-l="tr" lang="tr">Destek sayfası</span><span data-l="en" lang="en">Support page</span> <span aria-hidden="true">↗</span></a>
+          </p>
+        </div>
+      </li>
+
+      <li class="app" id="app-dateme" data-appid="6842953214" data-status="review">
+        <img class="app-icon" src="assets/icons/dateme.jpg" alt="" width="72" height="72" loading="lazy">
+        <div class="app-body">
+          <div class="app-top">
+            <h3>Date Me?</h3>
+            <span class="status"><span class="s-live"><span data-l="tr" lang="tr">App Store'da</span><span data-l="en" lang="en">On the App Store</span></span><span class="s-review"><span data-l="tr" lang="tr">İncelemede</span><span data-l="en" lang="en">In review</span></span></span>
+          </div>
+          <p class="app-meta"><span data-l="tr" lang="tr">Yaşam · Ara 2026</span><span data-l="en" lang="en">Lifestyle · Dec 2026</span></p>
+          <p class="app-desc">
+            <span data-l="tr" lang="tr">Bir davet gönder; günü, saati ve planı karşı taraf seçsin. Cevap mesajla geri gelir.</span>
+            <span data-l="en" lang="en">Send an invite; they pick the day, the time and the plan. The answer comes back by message.</span>
+          </p>
+          <p class="app-links">
+            <a class="store-link" href="https://apps.apple.com/app/id6842953214" hidden><span data-l="tr" lang="tr">App Store'da aç</span><span data-l="en" lang="en">View on the App Store</span> <span aria-hidden="true">↗</span></a>
+            <a href="https://dateme.expo.app/"><span data-l="tr" lang="tr">Web sayfası</span><span data-l="en" lang="en">Website</span> <span aria-hidden="true">↗</span></a>
+          </p>
+        </div>
+      </li>
+
+      <li class="app" id="app-closerdeck" data-appid="6838254980" data-status="live">
+        <img class="app-icon" src="assets/icons/closerdeck.jpg" alt="" width="72" height="72" loading="lazy">
+        <div class="app-body">
+          <div class="app-top">
+            <h3>Closer Deck</h3>
+            <span class="status"><span class="s-live"><span data-l="tr" lang="tr">App Store'da</span><span data-l="en" lang="en">On the App Store</span></span><span class="s-review"><span data-l="tr" lang="tr">İncelemede</span><span data-l="en" lang="en">In review</span></span></span>
+          </div>
+          <p class="app-meta"><span data-l="tr" lang="tr">Oyun · Kas 2026</span><span data-l="en" lang="en">Games · Nov 2026</span></p>
+          <p class="app-desc">
+            <span data-l="tr" lang="tr">Çiftler için 50 soruluk bir kart oyunu, tek telefonda oynanır. Kartı çek, sesli oku, kaydırıp geç.</span>
+            <span data-l="en" lang="en">A 50-question card game for couples, played on one phone. Draw a card, read it aloud, swipe it aside.</span>
+          </p>
+          <p class="app-links">
+            <a class="store-link" href="https://apps.apple.com/app/closer-deck/id6838254980"><span data-l="tr" lang="tr">App Store'da aç</span><span data-l="en" lang="en">View on the App Store</span> <span aria-hidden="true">↗</span></a>
+          </p>
+        </div>
+      </li>
+
+      <li class="app" id="app-tekhamle" data-appid="6838662154" data-status="live">
+        <img class="app-icon" src="assets/icons/tekhamle.jpg" alt="" width="72" height="72" loading="lazy">
+        <div class="app-body">
+          <div class="app-top">
+            <h3>Tek Hamle: Domino</h3>
+            <span class="status"><span class="s-live"><span data-l="tr" lang="tr">App Store'da</span><span data-l="en" lang="en">On the App Store</span></span><span class="s-review"><span data-l="tr" lang="tr">İncelemede</span><span data-l="en" lang="en">In review</span></span></span>
+          </div>
+          <p class="app-meta"><span data-l="tr" lang="tr">Bulmaca · Kas 2026</span><span data-l="en" lang="en">Puzzle · Nov 2026</span></p>
+          <p class="app-desc">
+            <span data-l="tr" lang="tr">Sakin bir domino zinciri bulmacası. Eksik taşları yerleştir, yönlerini ayarla, kırmızıya bir kez dokun.</span>
+            <span data-l="en" lang="en">A calm domino chain puzzle. Place the missing tiles, set their direction, then tap the red one once.</span>
+          </p>
+          <p class="app-links">
+            <a class="store-link" href="https://apps.apple.com/app/tek-hamle-domino/id6838662154"><span data-l="tr" lang="tr">App Store'da aç</span><span data-l="en" lang="en">View on the App Store</span> <span aria-hidden="true">↗</span></a>
+            <a href="https://cemre-tech.github.io/tekhamle-domino-support/"><span data-l="tr" lang="tr">Destek sayfası</span><span data-l="en" lang="en">Support page</span> <span aria-hidden="true">↗</span></a>
+          </p>
+        </div>
+      </li>
+
+      <li class="app" id="app-keyroke" data-appid="6835770554" data-status="live">
+        <img class="app-icon" src="assets/icons/keyroke.jpg" alt="" width="72" height="72" loading="lazy">
+        <div class="app-body">
+          <div class="app-top">
+            <h3>Keyroke</h3>
+            <span class="status"><span class="s-live"><span data-l="tr" lang="tr">App Store'da</span><span data-l="en" lang="en">On the App Store</span></span><span class="s-review"><span data-l="tr" lang="tr">İncelemede</span><span data-l="en" lang="en">In review</span></span></span>
+          </div>
+          <p class="app-meta"><span data-l="tr" lang="tr">Eğitim · Kas 2026</span><span data-l="en" lang="en">Education · Nov 2026</span></p>
+          <p class="app-desc">
+            <span data-l="tr" lang="tr">Sevdiğin şarkı ve sahnelerle İngilizce. Klip çalar, duyduğunu yazarsın.</span>
+            <span data-l="en" lang="en">English from the songs and scenes you love. A clip plays and you type what you hear.</span>
+          </p>
+          <p class="app-links">
+            <a class="store-link" href="https://apps.apple.com/app/keyroke/id6835770554"><span data-l="tr" lang="tr">App Store'da aç</span><span data-l="en" lang="en">View on the App Store</span> <span aria-hidden="true">↗</span></a>
+          </p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 02 Projects -->
+  <section class="wrap sec" id="projects" aria-labelledby="projects-title">
+    <header class="sec-head">
+      <span class="sec-num">02</span>
+      <h2 id="projects-title"><span data-l="tr" lang="tr">Açık kaynak ve araçlar</span><span data-l="en" lang="en">Open source and tools</span></h2>
+      <p class="sec-note"><span data-l="tr" lang="tr">2026'da yaptığım geliştirici araçları.</span><span data-l="en" lang="en">Developer tools I built in 2026.</span></p>
+    </header>
+
+    <div class="projects">
+      <article class="proj">
+        <p class="proj-tag"><span data-l="tr" lang="tr">Geliştirici aracı · Açık kaynak</span><span data-l="en" lang="en">Developer tooling · Open source</span></p>
+        <h3>ai-dev-bootstrap</h3>
+        <p class="proj-desc">
+          <span data-l="tr" lang="tr">Tek bir repo, üç AI kodlama ajanını (OpenCode, Claude Code, Codex) aynı skill'ler, MCP sunucuları ve genel kurallarla kurar.</span>
+          <span data-l="en" lang="en">One repository that sets up three AI coding agents (OpenCode, Claude Code and Codex) with the same skills, MCP servers and global rules.</span>
+        </p>
+        <p class="tags"><span>Bash</span><span>Node.js</span><span>MCP</span><span>Git hooks</span></p>
+        <p class="proj-links">
+          <a href="https://bootstrap.emregunal.com/"><span data-l="tr" lang="tr">Site</span><span data-l="en" lang="en">Website</span> <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/emregunal/bootstrap">GitHub <span aria-hidden="true">↗</span></a>
+        </p>
+      </article>
+
+      <article class="proj">
+        <p class="proj-tag"><span data-l="tr" lang="tr">Agent skill · Hareket tasarımı</span><span data-l="en" lang="en">Agent skill · Motion design</span></p>
+        <h3>Kinetic UI</h3>
+        <p class="proj-desc">
+          <span data-l="tr" lang="tr">Codex ve Claude Code için bir hareket tasarımı skill'i. Kaynak kodu GitHub'da açık.</span>
+          <span data-l="en" lang="en">A motion-design skill for Codex and Claude Code, with its source open on GitHub.</span>
+        </p>
+        <p class="tags"><span>SKILL.md</span><span>Codex</span><span>Claude Code</span></p>
+        <p class="proj-links">
+          <a href="http://skills.emregunal.com/"><span data-l="tr" lang="tr">Site</span><span data-l="en" lang="en">Website</span> <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Cemre-Tech/Kinetic-UI">GitHub <span aria-hidden="true">↗</span></a>
+        </p>
+      </article>
+
+      <article class="proj">
+        <p class="proj-tag"><span data-l="tr" lang="tr">Backend · Açık kaynak</span><span data-l="en" lang="en">Backend · Open source</span></p>
+        <h3>CommitGap</h3>
+        <p class="proj-desc">
+          <span data-l="tr" lang="tr">Veritabanı commit'i ile mesajın teslimi arasındaki boşluk için açık kaynak bir hata enjeksiyonu laboratuvarı (transactional outbox).</span>
+          <span data-l="en" lang="en">An open-source fault-injection lab for the gap between a database commit and message delivery (transactional outbox).</span>
+        </p>
+        <p class="tags"><span>Java 21</span><span>PostgreSQL</span><span>RabbitMQ</span><span>Docker</span><span>Toxiproxy</span></p>
+        <p class="proj-links">
+          <a href="http://commitgap.emregunal.com/"><span data-l="tr" lang="tr">Site</span><span data-l="en" lang="en">Website</span> <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Cemre-Tech/CommitGap">GitHub <span aria-hidden="true">↗</span></a>
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 03 Earlier work -->
+  <section class="wrap sec" id="work" aria-labelledby="work-title">
+    <header class="sec-head">
+      <span class="sec-num">03</span>
+      <h2 id="work-title"><span data-l="tr" lang="tr">Önceki işler</span><span data-l="en" lang="en">Earlier work</span></h2>
+      <p class="sec-note"><span data-l="tr" lang="tr">Vaka çalışmaları emregunal.com'da.</span><span data-l="en" lang="en">Case studies live on emregunal.com.</span></p>
+    </header>
+
+    <ul class="rows">
+      <li><a href="https://emregunal.com/work/luckydraw" data-site-path="/work/luckydraw"><span class="row-year">2026</span><span class="row-name">LuckyDraw System</span><span class="row-tag"><span data-l="tr" lang="tr">Tasarım mühendisliği · Gerçek zamanlı</span><span data-l="en" lang="en">Design engineering · Realtime</span></span><span class="row-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://emregunal.com/work/smtp-validator" data-site-path="/work/smtp-validator"><span class="row-year">2026</span><span class="row-name">SMTP Validator API</span><span class="row-tag"><span data-l="tr" lang="tr">API tasarımı · Backend</span><span data-l="en" lang="en">API design · Backend</span></span><span class="row-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://emregunal.com/work/visionos-analysis" data-site-path="/work/visionos-analysis"><span class="row-year">2025</span><span class="row-name">VisionOS Analysis</span><span class="row-tag"><span data-l="tr" lang="tr">Şirket içi araç · Ürün tasarımı</span><span data-l="en" lang="en">In-house tool · Product design</span></span><span class="row-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://emregunal.com/work/ai-nutrition-tracker" data-site-path="/work/ai-nutrition-tracker"><span class="row-year">2025</span><span class="row-name">AI Nutrition Tracker</span><span class="row-tag"><span data-l="tr" lang="tr">Tasarım mühendisliği · Full-stack</span><span data-l="en" lang="en">Design engineering · Full-stack</span></span><span class="row-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://emregunal.com/work/meditech" data-site-path="/work/meditech"><span class="row-year">2025</span><span class="row-name">Meditech</span><span class="row-tag"><span data-l="tr" lang="tr">Ürün tasarımı · Mobil</span><span data-l="en" lang="en">Product design · Mobile</span></span><span class="row-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://emregunal.com/work/hubyai" data-site-path="/work/hubyai"><span class="row-year">2024</span><span class="row-name">HubyAI</span><span class="row-tag"><span data-l="tr" lang="tr">Tasarım mühendisliği · Tanıtım sitesi</span><span data-l="en" lang="en">Design engineering · Marketing site</span></span><span class="row-arrow" aria-hidden="true">↗</span></a></li>
+      <li><a href="https://emregunal.com/work/sanitas-krankentransport" data-site-path="/work/sanitas-krankentransport"><span class="row-year">2024</span><span class="row-name">Sanitas Krankentransport</span><span class="row-tag"><span data-l="tr" lang="tr">Ürün tasarımı · Front-end</span><span data-l="en" lang="en">Product design · Front-end</span></span><span class="row-arrow" aria-hidden="true">↗</span></a></li>
+    </ul>
+  </section>
+
+  <!-- 04 Experience -->
+  <section class="wrap sec" id="experience" aria-labelledby="exp-title">
+    <header class="sec-head">
+      <span class="sec-num">04</span>
+      <h2 id="exp-title"><span data-l="tr" lang="tr">Deneyim</span><span data-l="en" lang="en">Experience</span></h2>
+      <p class="sec-note"><a href="https://emregunal.com/resume.pdf"><span data-l="tr" lang="tr">Özgeçmiş (PDF)</span><span data-l="en" lang="en">Résumé (PDF)</span> <span aria-hidden="true">↗</span></a></p>
+    </header>
+
+    <ol class="exp">
+      <li>
+        <p class="exp-date"><span data-l="tr" lang="tr">Haz 2026 – bugün</span><span data-l="en" lang="en">Jun 2026 – now</span></p>
+        <div>
+          <h3>Yaska Yatırım Holding</h3>
+          <p class="exp-role"><span data-l="tr" lang="tr">Junior Software Engineer, önce stajyer</span><span data-l="en" lang="en">Junior Software Engineer, started as an intern</span></p>
+          <p class="exp-desc"><span data-l="tr" lang="tr">Cihaz telemetrisi, sistem sağlığı ve gerçek zamanlı veri.</span><span data-l="en" lang="en">Device telemetry, system health and real-time data.</span></p>
+        </div>
+      </li>
+      <li>
+        <p class="exp-date"><span data-l="tr" lang="tr">Oca 2024 – Nis 2026</span><span data-l="en" lang="en">Jan 2024 – Apr 2026</span></p>
+        <div>
+          <h3>Diojen Tech</h3>
+          <p class="exp-role"><span data-l="tr" lang="tr">Software Developer, 2020 ve 2021'de stajyer</span><span data-l="en" lang="en">Software Developer, intern in 2020 and 2021</span></p>
+        </div>
+      </li>
+      <li>
+        <p class="exp-date">2017 – 2018</p>
+        <div>
+          <h3>Mondelez International</h3>
+          <p class="exp-role"><span data-l="tr" lang="tr">Stajyer</span><span data-l="en" lang="en">Intern</span></p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 05 Contact -->
+  <section class="wrap sec" id="contact" aria-labelledby="contact-title">
+    <div class="contact matbg">
+      <span class="sec-num sec-num-light">05</span>
+      <h2 id="contact-title"><span data-l="tr" lang="tr">Birlikte çalışalım mı?</span><span data-l="en" lang="en">Want to work together?</span></h2>
+      <p class="contact-text">
+        <span data-l="tr" lang="tr">Bir proje ya da pozisyon için iletişim formundan yazabilirsiniz. LinkedIn ve GitHub'dan da ulaşabilirsiniz.</span>
+        <span data-l="en" lang="en">Write to me about a project or a role through the contact form. LinkedIn and GitHub work too.</span>
+      </p>
+      <div class="cta">
+        <a class="btn btn-paper" href="https://emregunal.com/contact" data-site-path="/contact"><span data-l="tr" lang="tr">İletişim formu</span><span data-l="en" lang="en">Contact form</span> <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/emre-gunal">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="https://github.com/emregunal">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>© 2026 Emre Can Gunal · <span data-l="tr" lang="tr">İstanbul</span><span data-l="en" lang="en">Istanbul</span></p>
+  <p><span data-l="tr" lang="tr">Tam portföy:</span><span data-l="en" lang="en">Full portfolio:</span> <a href="https://emregunal.com" data-site-path="/">emregunal.com</a></p>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
